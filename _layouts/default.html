@@ -50,6 +50,7 @@
         </p>
         {%- assign links = site.social-network-links %}
         <p class="footer-links">
+          {%- if links.website %}<a href="https://{{ links.website | escape }}">personal webpage</a>{% endif %}
           {%- if links.email %}<a href="mailto:{{ links.email | escape }}">email</a>{% endif %}
           {%- if links.github %}<a href="https://github.com/{{ links.github | escape }}">github</a>{% endif %}
           {%- if links.twitter %}<a href="https://x.com/{{ links.twitter | escape }}">x</a>{% endif %}
