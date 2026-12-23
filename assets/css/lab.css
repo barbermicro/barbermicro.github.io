@@ -284,15 +284,16 @@ ol.pubs a {                              /* [doi] / [bioRxiv] / [research briefi
 }
 ol.pubs a:hover { color: var(--bg); background: var(--link); }
 
-/* ---------- press ---------- */
+/* ---------- press, teaching ---------- */
 
-ul.press { margin: 0 0 32px; padding: 0; max-width: var(--measure); }
-ul.press > li {
+ul.press, ul.courses { margin: 0 0 32px; padding: 0; max-width: var(--measure); }
+ul.press > li, ul.courses > li {
   list-style: none;
   padding: 14px 0;
   border-bottom: 1px dashed var(--hairline);
 }
-ul.press > li > strong:first-child {     /* outlet */
+ul.press > li > strong:first-child,      /* outlet */
+ul.courses > li > strong:first-child {   /* course number */
   display: block;
   font-size: 12px;
   font-weight: 400;
@@ -300,6 +301,7 @@ ul.press > li > strong:first-child {     /* outlet */
   text-transform: uppercase;
   color: var(--amber);
 }
+ul.courses .terms { display: block; font-size: 14px; color: var(--muted); }   /* semesters */
 
 /* ---------- footer ---------- */
 
@@ -322,14 +324,25 @@ ul.press > li > strong:first-child {     /* outlet */
 
 /* ---------- small screens ---------- */
 
+/* The full six-tab menu needs ~700px. Below 800px it goes compact (one row
+   down to ~480px); on phones it wraps to two rows, and the current page gets a
+   closed box because a tab on the upper row can't sit on the header rule. */
+@media (max-width: 800px) {
+  .site-nav { gap: 0; font-size: 13px; }
+  .site-nav a { flex: none; padding: 6px 7px 7px; }
+  .site-nav a::before { content: ""; }
+}
+@media (max-width: 500px) {
+  .site-nav { gap: 6px 0; margin-bottom: 0; padding-bottom: 14px; }
+  .site-nav a { padding: 4px 7px; border-bottom: 1px dashed transparent; }
+  .site-nav a[aria-current="page"] { border-bottom-color: var(--green); }
+}
+
 @media (max-width: 640px) {
   body { font-size: 15px; }
   header { padding-top: 22px; margin-bottom: 32px; }
   header h1 { font-size: 25px; }
   header h2 { font-size: 13px; margin-bottom: 16px; }
-  .site-nav { flex-wrap: nowrap; overflow-x: auto; gap: 0; font-size: 13px; scrollbar-width: none; }
-  .site-nav a { flex: none; padding: 6px 7px 7px; }
-  .site-nav a::before { content: ""; }
   #main_content h1 { font-size: 23px; }
   #main_content h2 { font-size: 19px; margin-top: 44px; }
   p.lede { font-size: 16px; }
