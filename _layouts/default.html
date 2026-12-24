@@ -50,11 +50,11 @@
         </p>
         {%- assign links = site.social-network-links %}
         <p class="footer-links">
-          {%- if links.website %}<a href="https://{{ links.website | escape }}">personal webpage</a>{% endif %}
-          {%- if links.email %}<a href="mailto:{{ links.email | escape }}">email</a>{% endif %}
-          {%- if links.github %}<a href="https://github.com/{{ links.github | escape }}">github</a>{% endif %}
-          {%- if links.twitter %}<a href="https://x.com/{{ links.twitter | escape }}">x</a>{% endif %}
-          {%- if links.linkedin %}<a href="https://www.linkedin.com/in/{{ links.linkedin | escape }}">linkedin</a>{% endif %}
+          {%- if links.website %}<a href="https://{{ links.website | escape }}" title="{{ links.website | escape }}"><img src="{{ '/assets/felixbarber-nz.png' | relative_url }}" alt="personal webpage" width="14" height="20"></a>{% endif %}
+          {%- if links.email %}<a class="icon" href="mailto:{{ links.email | escape }}" aria-label="Email" title="{{ links.email | escape }}">{% include icons/email.svg %}</a>{% endif %}
+          {%- if links.github %}<a class="icon" href="https://github.com/{{ links.github | escape }}" aria-label="GitHub" title="GitHub">{% include icons/github.svg %}</a>{% endif %}
+          {%- if links.twitter %}<a class="icon" href="https://x.com/{{ links.twitter | escape }}" aria-label="X" title="X">{% include icons/x.svg %}</a>{% endif %}
+          {%- if links.linkedin %}<a class="icon" href="https://www.linkedin.com/in/{{ links.linkedin | escape }}" aria-label="LinkedIn" title="LinkedIn">{% include icons/linkedin.svg %}</a>{% endif %}
         </p>
       </div>
     </footer>
