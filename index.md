@@ -26,10 +26,6 @@ We study bacterial growth and shape, using the tools of modern microscopy, compu
 - **2026-03-27** Vini Subramanian, a biophysics graduate student, has joined the lab! Welcome, Vini!
 {: .log}
 
-## Code
-
-Our code is publicly available at [GitHub](https://github.com/felixbarber/WTA_peptidoglycan_nanostructure).
-
 ## Contact
 
 - **mailing address** Riffe R905, 496 W 12th Ave, Columbus, OH 43210, United States
@@ -39,3 +35,7 @@ Our code is publicly available at [GitHub](https://github.com/felixbarber/WTA_pe
 <figure class="narrow">
   <img src="/assets/office_space.jpg" alt="The Barber Lab office in the Riffe Building" width="1600" height="1205" loading="lazy">
 </figure>
+
+## Code
+
+Our code is publicly available at [GitHub](https://github.com/felixbarber/WTA_peptidoglycan_nanostructure).
