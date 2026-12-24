@@ -32,7 +32,8 @@ Our code is publicly available at [GitHub](https://github.com/felixbarber/WTA_pe
 
 ## Contact
 
-- **office** Riffe R905, 496 W 12th Ave, Columbus, OH 43210, United States
+- **mailing address** Riffe R905, 496 W 12th Ave, Columbus, OH 43210, United States
+- **profile** [![](/assets/osu-block-o.svg){: .osu width="14" height="18"}Department of Microbiology faculty profile](https://microbiology.osu.edu/people/barber.527)
 {: .contact}
 
 <figure class="narrow">

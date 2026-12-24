@@ -248,13 +248,14 @@ ul.people strong a:hover { color: var(--green); }
 /* ---------- contact block (home) ---------- */
 
 ul.contact { margin: 0 0 24px; padding: 0; }
-ul.contact > li { position: relative; padding: 0 0 6px 7em; list-style: none; }
+ul.contact > li { position: relative; padding: 0 0 6px 10em; list-style: none; }   /* label column fits "mailing address" */
 ul.contact > li > strong:first-child {    /* label column */
   position: absolute;
   left: 0;
   font-weight: 400;
   color: var(--amber);
 }
+ul.contact img.osu { width: auto; height: 18px; vertical-align: -3px; margin-right: 0.5em; }   /* Ohio State Block O beside the faculty profile link */
 
 /* ---------- publications ---------- */
 
@@ -352,7 +353,8 @@ ul.courses .terms { display: block; font-size: 14px; color: var(--muted); }   /*
   ul.log > li > strong:first-child { position: static; display: block; }
   ul.people { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
   ol.pubs > li { padding-left: 2.8em; }
-  ul.contact > li { padding-left: 5.5em; }
+  ul.contact > li { padding-left: 0; }
+  ul.contact > li > strong:first-child { position: static; display: block; }
 }
 
 @media (prefers-reduced-motion: reduce) {
